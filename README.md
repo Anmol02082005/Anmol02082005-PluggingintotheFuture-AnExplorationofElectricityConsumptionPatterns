@@ -1,0 +1,2 @@
+# Anmol02082005-PluggingintotheFuture-AnExplorationofElectricityConsumptionPatterns
+project tableau
